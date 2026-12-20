@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository is archived and no longer maintained. Its dependencies have known, unresolved security vulnerabilities. Do not use this code in production.
+
 # FoodCalculator
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.4.
